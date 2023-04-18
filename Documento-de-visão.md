@@ -39,7 +39,7 @@ Nosso projeto visa solucionar este problema por meio da informatização de um a
 
 
 
-Para | o corpo docente e responsáveis
+Para | Donos
 -- | --
 que | necessitam de uma ferramenta para o controle nos pedidos e nos pagamentos| 
 que | faz o controle sobre hamburgueria dos pedidos e dos apagamentos dos pediddos
