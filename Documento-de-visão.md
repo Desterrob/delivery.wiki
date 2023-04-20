@@ -33,7 +33,7 @@ Nosso projeto visa solucionar este problema por meio da informatização de um a
 | ------------- | ------------- |
 |  que afeta   | os donos ,os clientes |
 | cujo impacto é  | cujas atrasa e cujos pedido |
-| e uma boa solução seria  |   |
+| e uma boa solução seria  | controlar informações dos pedidos e da entrega pelo funcionário|
 
 # 2.3 Instrução de posição do produto
 
