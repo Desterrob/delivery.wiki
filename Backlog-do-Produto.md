@@ -4,7 +4,7 @@
 
 Identificador | História | Pontuação
 -- | -- | --
-US01 | Eu como donos desejo manter hamburgueria o organizada para  pedidos clientes . | 0
+US01 | Eu como donos desejo manter hamburgueria o organizada para  pedidos  dos clientes . | 0
 US02 | Eu como donos desejo acampanha pedidos feitos para gerenciar as entregas e saida . | 0
 US03 | Eu como funcionário da hamburgueria desejo consultar os pedidos feitos . | 0
 US04 | Eu como donos desejo manter os funcionario para melhoa atendimentos e saida do pedidos e avaliar pedidos. | 0
