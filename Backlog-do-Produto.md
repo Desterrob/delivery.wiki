@@ -5,7 +5,7 @@
 Identificador | História | Pontuação
 -- | -- | --
 US01 | Eu como funcionario desejo manter  a organizada na hamburgueria para  pedidos  dos clientes . | 0
-US02 | Eu como donos desejo acampanha pedidos feitos para gerenciar as entregas e saida . | 0
+US02 | Eu como donos desejo acampanha funcionamentos da hamburgueria para atender bem funcionarios e os clientes. | 0
 US03 | Eu como funcionário da hamburgueria desejo consultar os pedidos feitos . | 0
 US04 | Eu como donos desejo manter os funcionario para melhora atendimentos dos clientes e saida do pedidos e avaliar pedidos. | 0
 US06 | Eu como donos desejo visualizar o(s) pedidos(ns) do(s) clientes(s) na qual for  fazer entregue. | 0
