@@ -18,22 +18,22 @@ Este artefato documenta assuntos relacionados a visões de casos de uso e de ló
 
 Ator | Descrição
 -- | --
-Adm(Dono) | O adm irá manter os dados do corpo dos funcionario, dos cliente e poderá consultar os dados dos cliente.
-Aluno | O aluno irá registrar sua entrada e saída e poderá consultar seus dados
-Responsável | O responsável pode consultar os dados do aluno e será notificado da sua entrada e saída
-Professor | O professor pode consultar dados dos alunos e gerar notificação
-Secretário | O secretário pode registrar nota e consultar dados dos aluno
+donos| manter os dados funcionario atualizados para consultas   .
+funcionario| funcionario irá registrar a entrada e saída dos o pedidos
+cliente | O cliente pode consultar os dados sobre pedidos e será notificado  sua  saída
+dono| O dono pode consultar dados dos pedidos 
+funcionario | O funcionario pode registrar nota e consultar dados dos pedidos
 
 
 
 #### 2.2 Descrições de Casos de Uso
-Ator | Descrição
+caso| Descrição
 -- | --
-Adm(Diretor) | O adm irá manter os dados do corpo docente, dos alunos e poderá consultar os dados dos alunos
-Aluno | O aluno irá registrar sua entrada e saída e poderá consultar seus dados
-Responsável | O responsável pode consultar os dados do aluno e será notificado da sua entrada e saída
-Professor | O professor pode consultar dados dos alunos e gerar notificação
-Secretário | O secretário pode registrar nota e consultar dados dos aluno
+Acompanha funcionamento| O acompanha chegada dos funcionario e abrir e fechamento
+visualizar pedidos | O cliente pode visualizar pedidos se ja foi entregue
+saida dos pedidos e avaliar | se pedidos ja saiu para entrega e avliar atendimento e pedidos
+cardapio no aplicativo | mostrar opcoes no cardapio 
+manter hamburgueria organizada | organizar sobre a compra dos engredientes e hora chegada dos clientes
 
 # 3. Visão Lógica
 # 3.1 Classe
