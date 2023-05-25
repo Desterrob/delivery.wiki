@@ -8,7 +8,9 @@ Este documento possui como finalidade a elucidação das questões relacionadas 
 Este artefato documenta assuntos relacionados a visões de casos de uso e de lógica do projeto.
 
 # 2. Visão dos Casos de Uso
-![Diagrama barbara drawio](https://github.com/Desterrob/delivery/assets/127902430/c401c9eb-c37f-4292-b42d-3f7a121e3ae5)
+
+![Diagrama barbara drawio(1)](https://github.com/Desterrob/delivery/assets/127902430/30ba93ef-0fe5-4237-ba66-562ee905fec0)
+
 
 
 # 2.1 Atores de Casos de Uso
