@@ -11,8 +11,6 @@ Este artefato documenta assuntos relacionados a visões de casos de uso e de ló
 
 ![Diagrama barbara drawio(1)](https://github.com/Desterrob/delivery/assets/127902430/30ba93ef-0fe5-4237-ba66-562ee905fec0)
 
-
-
 # 2.1 Atores de Casos de Uso
 <html>
 <body>
@@ -39,4 +37,10 @@ manter hamburgueria organizada | organizar sobre a compra dos engredientes e hor
 
 # 3. Visão Lógica
 # 3.1 Classe
+
+
+
+
+
+
 
