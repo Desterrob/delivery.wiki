@@ -38,6 +38,8 @@ manter hamburgueria organizada | organizar sobre a compra dos engredientes e hor
 # 3. Visão Lógica
 # 3.1 Classe
 
+![desterrro(1)(1) drawio](https://github.com/Desterrob/delivery/assets/127902430/a06f646c-738a-4f1e-a57c-db06d1cd29de)
+
 
 
 
