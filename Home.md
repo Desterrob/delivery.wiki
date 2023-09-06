@@ -1,6 +1,6 @@
- # Projeto Delivery
+ # Projeto laboratorio
 
- O Projeto é running example da disciplina de Análise e Projeto de Sistemas.
+ O Projeto é
 # Equipe
 | Nome          | Responsabilidade   | E-mail |   Github|
 | ------------- | -------------      |--------|-----------
